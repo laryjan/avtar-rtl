@@ -1,0 +1,264 @@
+/* RTL Style CSS Code */
+
+.dark-body,
+.dark-body .search-popup .color-layer,
+.dark-body .project-section-four,
+.dark-body .search-popup .form-group input[type="text"],
+.dark-body .search-popup .form-group input[type="search"]{
+	background-color: #131319;
+}
+
+.dark-body .xs-sidebar-widget,
+.dark-body .project-detail,
+.dark-body .newsletter-one,
+.dark-body .testimonial-two,
+.dark-body .project-two,
+.dark-body .clients-two,
+.dark-body .main-menu .navigation > li > .mega-menu,
+.dark-body .testimonial-one{
+	background-color: #19191a;
+	background-image: inherit !important;
+}
+
+.dark-body .news-detail_two p,
+.dark-body .career-detail_info li,
+.dark-body .job-list_detail li,
+.dark-body .team-detail_two-text,
+.dark-body .business-block_one-text,
+.dark-body .service-block_three-text,
+.dark-body .news-block_two-text,
+.dark-body .shop-item .rating .light,
+.dark-body .service-block_two-text,
+.dark-body .shop-detail_text,
+.dark-body .prod-tabs .tabs-content p,
+.dark-body .accordion-box.style-two .block .content .text,
+.dark-body .team-detail_two .contact-box .text,
+.dark-body .news-block_one-date,
+.dark-body .testimonial-block_two-text,
+.dark-body .news-block_one-more,
+.dark-body .sec-title_text,
+.dark-body p{
+	opacity: 0.70;
+	color: var(--white-color);
+}
+
+.dark-body .service-block_one-inner{
+	border-color: rgba(255,255,255,0.20);
+}
+
+.dark-body .service-two_pattern,
+.dark-body .clients-two_pattern{
+	display: none;
+}
+
+.dark-body .service-block_two-number,
+.dark-body .service-block_one-number{
+	-webkit-text-stroke-color: rgba(255,255,255, 1);
+}
+
+.dark-body .team-detail_two-title,
+.dark-body .marketing-two h1,
+.dark-body .news-block_two-heading a,
+.dark-body .about-two_heading,
+.dark-body .skills .count-box,
+.dark-body .newsletter-one_title,
+.dark-body .newsletter-one_text,
+.dark-body .related-products h3,
+.dark-body .shop-comment-form h4,
+.dark-body .shop-comment-form .rating-box .text,
+.dark-body .shop-detail .comment-box .text,
+.dark-body .shop-detail .comment-box .comment-info,
+.dark-body .prod-tabs .tabs-content .tab .title,
+.dark-body .team-detail_two-list li span,
+.dark-body .team-detail_two-list li,
+.dark-body .team-detail_two-socials span,
+.dark-body .team-detail_two-subtitle,
+.dark-body .team-detail_two .contact-box h3,
+.dark-body .reward-block_one-heading a,
+.dark-body .project-detail_info strong,
+.dark-body .project-detail_list li,
+.dark-body .filter-box .results,
+.dark-body .project-detail_middle-box h4,
+.dark-body .skills .skill-item .skill-header .skill-title,
+.dark-body .news-block_one-heading a,
+.dark-body .counter-one_text,
+.dark-body .counter-one_count,
+.dark-body .privacy-section h3,
+.dark-body .privacy-section h4,
+.dark-body .styled-pagination li a,
+.dark-body .news-block_three-heading a,
+.dark-body .news-block_three-author,
+.dark-body .news-block_three-author strong,
+.dark-body .testimonial-two_carousel_prev,
+.dark-body .testimonial-two_carousel_next,
+.dark-body .career-one_list li,
+.dark-body .hiring-one_title,
+.dark-body .job-post .number,
+.dark-body .job-post .job-title,
+.dark-body .job-post .positions,
+.dark-body .career-detail_info li strong,
+.dark-body .career-detail h4,
+.dark-body .privacy-section .privacy-list li,
+.dark-body .testimonial-block_two-author strong,
+.dark-body .business-block_one-heading a,
+.dark-body .service-block_three-heading a,
+.dark-body .service-block_two-heading a,
+.dark-body .service-block_one-heading a,
+.dark-body .about-one_list li,
+.dark-body .shop-item h5 a,
+.dark-body .shop-item .price,
+.dark-body .shop-detail_title,
+.dark-body .shop-detail_rating i,
+.dark-body .shop-detail_list li,
+.dark-body .shop-detail_list li span,
+.dark-body .shop-detail_socials .share,
+.dark-body .shop-detail_socials li a,
+.dark-body .cart-table thead tr th,
+.dark-body .cart-table .prod-title,
+.dark-body .cart-table .prod-text,
+.dark-body .cart-table tbody tr td.price,
+.dark-body .cart-table tbody tr td.sub-total,
+.dark-body .shop-comment-form .form-group label,
+.dark-body .shop-comment-form .rating-box .rating a,
+.dark-body .shop-comment-form .rating-box .rating,
+.dark-body .shop-detail_rating .fa-star.light,
+.dark-body .shoping-cart-section .check-box label,
+.dark-body .sidebar .search-box .form-group input::placeholder,
+.dark-body .sidebar .search-box .form-group textarea::placeholder,
+.dark-body .sidebar .search-box .form-group input[type="text"],
+.dark-body .sidebar .search-box .form-group input[type="search"],
+.dark-body .quantity-box .bootstrap-touchspin .glyphicon-chevron-down:before,
+.dark-body .quantity-box .bootstrap-touchspin .glyphicon-chevron-up:before,
+.dark-body .quantity-box .item-quantity input.qty-spinner,
+.dark-body .cart-totals li,
+.dark-body .shipping-list li,
+.dark-body .order-totals li,
+.dark-body .register-one h4,
+.dark-body .styled-form .form-group .check-box label,
+.dark-body .styled-form .forgot-psw,
+.dark-body .checkout-section h4,
+.dark-body .news-detail_heading,
+.dark-body .news-detail_two-author,
+.dark-body .news-detail_two-meta li,
+.dark-body .news-detail_two-heading,
+.dark-body .news-detail_two blockquote,
+.dark-body .news-detail blockquote .blockquote_inner,
+.dark-body .order-box .order-total,
+.dark-body .accordion-box .block .icon-outer,
+.dark-body .shipping-form .check-box label,
+.dark-body .post-share-options .social-box span,
+.dark-body .shoping-cart-section .total-column .title-box h6,
+.dark-body .filter-box .form-group .ui-selectmenu-button.ui-button,
+.dark-body .accordion-box.style-two .block .acc-btn,
+.dark-body .sidebar-page-container .comments-area .comment-box strong,
+.dark-body .comment-form-outer .rating strong,
+.dark-body .service-detail_subtitle,
+.dark-body .service-detail_list li,
+.dark-body .about-one_subtitle,
+.dark-body .sidebar-title h5,
+.dark-body .alternate-news h4,
+.dark-body .likes-option li,
+.dark-body .error-section h1,
+.dark-body .error-section h2,
+.dark-body .error-section .text,
+.dark-body .contact-block_one h5,
+.dark-body .contact-block_one .text,
+.dark-body .sidebar-info-contents .content-inner h5,
+.dark-body .sidebar-info-contents .no-cart,
+.dark-body .main-menu .navigation > li .mega-menu-bar .column > ul > li > a,
+.dark-body .contact-form .form-group .check-box label,
+.dark-body .main-menu .navigation > li .mega-menu-bar h6,
+.dark-body .contact-one.style-two .contact-one_form-outer h3,
+.dark-body .contact-one.style-two .contact-one_title-outer .sec-title_heading,
+.dark-body .news-detail_two .post-share-options .post-tags a,
+.dark-body .news-detail_two .post-share-options .social-links li a,
+.dark-body .news-detail_two-author-two-title,
+.dark-body .news-detail_two-author-two-text,
+.dark-body .news-detail_two .post-grid_icon,
+.dark-body .sidebar-page-container .group-title h4,
+.dark-body .post-share-options .tags span,
+.dark-body .post-share-options .tags a,
+.dark-body .category-list li a,
+.dark-body .post-block .inner-box h6 a,
+.dark-body .post-block .rating,
+.dark-body .xs-sidebar-group .close-button,
+.dark-body .post-block .inner-box .price-box,
+.dark-body .post-widget .post h6 a,
+.dark-body .post-widget .post .post-date,
+.dark-body .popular-tags a,
+.dark-body .sec-title_heading,
+.dark-body .search-popup .close-search span,
+.dark-body .search-popup .form-group input[type="submit"],
+.dark-body .search-popup .form-group button{
+	color: var(--white-color);
+}
+
+.dark-body .search-popup .form-group input[type="text"],
+.dark-body .search-popup .form-group input[type="search"]{
+	color: var(--white-color);
+}
+
+.dark-body .search-popup input::placeholder,
+.dark-body .search-popup textarea::placeholder{
+	color:var(--white-color);
+}
+
+.dark-body .news-block_one-arrow{
+	color: var(--color-six);
+	background-color: var(--white-color);
+}
+
+.dark-body .reward-block_one-year::before{
+	background-color: var(--white-color);
+}
+
+.dark-body .contact-one_title-outer .sec-title_heading{
+	color: var(--color-six);
+}
+
+.dark-body .item-quantity,
+.dark-body .filter-box,
+.dark-body .cart-total-box,
+.dark-body .styled-pagination li a,
+.dark-body .clients-three_image,
+.dark-body .news-block_three-inner,
+.dark-body .shop-detail_socials li a,
+.dark-body .cart-table tbody tr,
+.dark-body .cart-totals li,
+.dark-body .shipping-list li,
+.dark-body .order-totals li,
+.dark-body .order-box,
+.dark-body .popular-tags a,
+.dark-body .shipping-outer .cart-shipping-box,
+.dark-body .testimonial-two_carousel_prev,
+.dark-body .testimonial-two_carousel_next,
+.dark-body .testimonial-block_two-content,
+.dark-body .privacy-section .privacy-content,
+.dark-body .shop-detail_gallery-column .thumb,
+.dark-body .sidebar-widget .widget-content,
+.dark-body .news-detail blockquote,
+.dark-body .post-share-options .tags a,
+.dark-body .news-detail_two-content,
+.dark-body .sidebar-info-contents .lower-box,
+.dark-body .main-menu .navigation > li .mega-menu-bar h6,
+.dark-body .shop-detail .prod-tabs .tab-btns::before,
+.dark-body .sidebar .search-box .form-group input[type="text"],
+.dark-body .sidebar .search-box .form-group input[type="search"],
+.dark-body .cart-table tbody tr .prod-column .column-box .prod-thumb,
+.dark-body .accordion-box.style-two .block,
+.dark-body .marketing-two .animation_mode,
+.dark-body .search-popup .form-group input[type="text"],
+.dark-body .search-popup .form-group input[type="search"]{
+	border-color: rgba(255,255,255,0.20);
+}
+
+.dark-body .shop-item .image,
+.dark-body .news-detail_two blockquote .quote-icon,
+.dark-body .team-detail_two .contact-box{
+	background-color: rgba(255,255,255,0.05);
+}
+
+.dark-body .inter-fixed-text .links-text li .tag,
+.dark-body .inter-fixed-text .links-text li h2{
+	color: var(--white-color);
+}

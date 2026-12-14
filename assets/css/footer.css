@@ -1,0 +1,375 @@
+
+/*** 
+
+====================================================================
+	Main Footer
+====================================================================
+
+***/
+
+.main-footer{
+	position:relative;
+}
+
+.main-footer .inner-container{
+	position:relative;
+	padding: 80px 0px 0px;
+	background-color: var(--color-six);
+}
+
+.footer-logo{
+	position: relative;
+	margin-bottom: 30px;
+}
+
+.main-footer p{
+	font-size: 14px;
+	margin-bottom: 20px;
+	color: var(--color-four);
+}
+
+.footer_bg-image{
+	position: absolute;
+	left: -400px;
+	top: 0px;
+	right: 410px;
+	bottom: 0px;
+	background-size: cover;
+	background-color: var(--color-six);
+}
+
+.footer_socials{
+	position: relative;
+	margin-top: 25px;
+}
+
+.footer_socials a{
+	position: relative;
+	display: inline-block;
+	font-size: 16px;
+	margin-right: 18px;
+	color: var(--white-color);
+	font-family: 'Font Awesome 5 Brands';
+}
+
+.footer_socials a:hover{
+	color: var(--main-color);
+}
+
+.main-footer .widgets-section{
+	position:relative;
+	padding-bottom: 30px;
+}
+
+.footer-title{
+	font-weight: 600;
+	margin-top: 10px;
+	margin-bottom: 20px;
+	color: var(--white-color);
+	text-transform: capitalize;
+}
+
+.footer-column{
+	position: relative;
+	margin-bottom: 30px;
+}
+
+.footer_list{
+	position: relative;
+	display: inline-block;
+	padding-top: var(--padding-top-20);
+	border-top: 1px solid var(--color-twentynine);
+}
+
+.footer_list li{
+	position: relative;
+	margin-bottom: 10px;
+	color: var(--white-color);
+	font-size: var(--font-16);
+}
+
+.footer_list li:last-child{
+	margin-bottom: var(--margin-zero);
+}
+
+/* Footer List */
+
+.footer-list{
+	position: relative;
+}
+
+.footer-list li{
+	position: relative;
+	margin-bottom: 8px;
+}
+
+.footer-list li:last-child{
+	margin-bottom: var(--margin-zero);
+}
+
+.footer-list li a{
+	position: relative;
+	font-size: 14px;
+	line-height: 28px;
+	font-weight: 500;
+	color: var(--color-four);
+
+	transition:all 300ms ease;
+	-moz-transition:all 300ms ease;
+	-webkit-transition:all 300ms ease;
+	-ms-transition:all 300ms ease;
+	-o-transition:all 300ms ease;
+}
+
+.footer-list li a::before{
+	position: absolute;
+	content: '\f058';
+	left: 0px;
+	top: -3px;
+	opacity: 0;
+	font-weight: 800;
+	color: var(--main-color);
+	font-family: 'Font Awesome 5 Free';
+	transition:all 300ms ease;
+	-moz-transition:all 300ms ease;
+	-webkit-transition:all 300ms ease;
+	-ms-transition:all 300ms ease;
+	-o-transition:all 300ms ease;
+}
+
+.footer-list li a:hover::before{
+	opacity: 1;
+}
+
+.footer-list li a:hover{
+	color: var(--main-color);
+	padding-left: 25px;
+}
+
+.footer-address{
+	position: relative;
+	font-weight: 600;
+	font-size: 14px;
+	line-height: 28px;
+	margin-bottom: 15px;
+	color: var(--color-four);
+}
+
+.footer-contact_info{
+	position: relative;
+}
+
+.footer-contact_info li{
+	position: relative;
+	font-size: 14px;
+	color: var(--color-four);
+	margin-bottom: 10px;
+}
+
+.footer-contact_info li:last-child{
+	margin-bottom: 0px;
+}
+
+.newsletter-widget{
+	margin-left: -35px;
+	padding-right: 45px;
+}
+
+/* Newsletter Box */
+
+.newsletter-box {
+    position: relative;
+	margin-top: 25px;
+}
+
+.newsletter-box .form-group {
+    position: relative;
+    margin: 0px;
+    width: 100%;
+    max-width: 100%;
+}
+
+.newsletter-box .form-group input[type="text"],
+.newsletter-box .form-group input[type="email"] {
+    position: relative;
+    line-height: 43px;
+    display: block;
+    height: 60px;
+    width: 100%;
+	border-radius: 0px;
+    box-shadow: var(--white-color);
+    font-size: 14px;
+    transition: all 500ms ease;
+    -moz-transition: all 500ms ease;
+    -webkit-transition: all 500ms ease;
+    -ms-transition: all 500ms ease;
+    -o-transition: all 500ms ease;
+    padding: 10px 20px;
+	color: var(--color-six);
+	text-transform: capitalize;
+}
+
+.newsletter-box .form-group button{
+    position: relative;
+    line-height: 40px;
+	text-align: center;
+    display: inline-block;
+    font-size: 14px;
+	padding: 5px 26px;
+	font-weight: 500;
+	margin-top: 25px;
+    color: var(--white-color);
+    text-transform: capitalize;
+    background-color: var(--main-color);
+}
+
+.newsletter-box .form-group button:hover{
+	color: var(--color-six);
+	background-color: var(--white-color);
+}
+
+/* Footer Bottom */
+
+.footer-bottom{
+	position: relative;
+	padding: 25px 0px;
+	border-top:1px solid rgba(255,255,255,0.10);
+}
+
+.copyright{
+	position: relative;
+	font-weight: 400;
+	font-size: 14px;
+	color: var(--color-four);
+}
+
+.footer_bg-image-two{
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	right: 0px;
+	bottom: 0px;
+	background-size: cover;
+}
+
+.footer_bg-image-three{
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	right: 0px;
+	bottom: 0px;
+	background-size: cover;
+	background-color: var(--black-color);
+}
+
+.footer_bg-image-three::before{
+	position: absolute;
+	content: '';
+	left: 0px;
+	top: 0px;
+	right: 0px;
+	bottom: 0px;
+	opacity: 0.80;
+	background-color: var(--black-color);
+}
+
+.main-footer.style-two{
+	background-color: var(--color-six);
+}
+
+.main-footer.style-two .inner-container{
+	background: none;
+}
+
+.main-footer.style-two .newsletter-widget{
+	margin: 0px;
+	padding: 0px;
+}
+
+/* Instagram Widget */
+
+.instagram-widget .images-outer{
+	position:relative;
+	margin:0px -3px;
+}
+
+.instagram-widget .image-box{
+	position:relative;
+	float:left;
+	width:33.333%;
+	padding:0px 3px;
+	margin-bottom:6px;
+}
+
+.instagram-widget .image-box img{
+	position:relative;
+	display:block;
+	width:100%;
+	-webkit-transition:all 300ms ease;
+	-ms-transition:all 300ms ease;
+	-o-transition:all 300ms ease;
+	-moz-transition:all 300ms ease;
+	transition:all 300ms ease;
+}
+
+.instagram-widget .image-box img:hover{
+	opacity:0.70;
+}
+
+/* Footer Contact List */
+
+.footer-contact_list{
+	position: relative;
+}
+
+.footer-contact_list li{
+	position: relative;
+	margin-bottom: 20px;
+	padding-left: 50px;
+	font-size: 14px;
+	color: var(--color-four);
+}
+
+.footer-contact_list li .icon{
+	position: absolute;
+	left: 0px;
+	top: 6px;
+	line-height: 1em;
+}
+
+.footer-contact_list li strong{
+	position: relative;
+	display: block;
+	font-weight: 700;
+	font-size: 16px;
+	margin-bottom: 5px;
+	color: var(--white-color);
+}
+
+.footer-bottom.style-two{
+	border: none;
+	background-color: var(--color-six);
+}
+
+.footer-bottom_nav{
+	position: relative;
+}
+
+.footer-bottom_nav li{
+	position: relative;
+	font-size: 14px;
+	margin-left: 25px;
+	font-weight: 600;
+	display: inline-block;
+	color: var(--white-color);
+	text-transform: uppercase;
+}
+
+.footer-bottom_nav li a{
+	position: relative;
+	color: var(--white-color);
+}
+
+.footer-bottom_nav li a:hover{
+	color: var(--main-color);
+}
